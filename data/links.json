@@ -1,0 +1,47 @@
+[
+ {
+  "title": "SIU Guaraní",
+  "url": "https://autogestion.guarani.unlp.edu.ar/",
+  "category": "Institucional",
+  "audience": [],
+  "priority": 1,
+  "active": true,
+  "tags": []
+ },
+ {
+  "title": "Drive de apuntes",
+  "url": "https://drive.google.com/drive/folders/1wgYE9KfsYvwF2cqnEEHbfzVEiTagKL6n",
+  "category": "Parciales y apuntes",
+  "audience": [],
+  "priority": 2,
+  "active": true,
+  "tags": []
+ },
+ {
+  "title": "Ventanilla de Alumnos",
+  "url": "https://www.exactas.unlp.edu.ar/ventanilla-de-alumnos/",
+  "category": "Institucional",
+  "audience": [],
+  "priority": 3,
+  "active": true,
+  "tags": []
+ },
+ {
+  "title": "Reglamento de cursada",
+  "url": "https://www.exactas.unlp.edu.ar/reglamento-de-estudiantes/",
+  "category": "Consultas frecuentes",
+  "audience": [],
+  "priority": 4,
+  "active": true,
+  "tags": []
+ },
+ {
+  "title": "Mail de Ventanilla",
+  "url": "mailto:consultaalumnos@exactas.unlp.edu.ar",
+  "category": "Contacto",
+  "audience": [],
+  "priority": 5,
+  "active": true,
+  "tags": []
+ }
+]

@@ -1,0 +1,264 @@
+{
+ "updated": "2026-12-27",
+ "source": "Plan oficial, Facultad de Ciencias Exactas UNLP",
+ "careers": [
+  {
+   "id": "lic-fisica",
+   "name": "Licenciatura en Física",
+   "short": "Física",
+   "plan": "1988",
+   "info": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_fisica__plan_1988_.pdf",
+   "official": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_fisica__plan_1988_.pdf",
+   "courses": [
+    {
+     "c": "E0201",
+     "n": "Análisis Matemático I",
+     "s": 1,
+     "a": 1
+    },
+    {
+     "c": "E0202",
+     "n": "Álgebra",
+     "s": 1,
+     "a": 1
+    },
+    {
+     "c": "E0204",
+     "n": "Física General I",
+     "s": 1
+    },
+    {
+     "c": "E0205",
+     "n": "Física Experimental I",
+     "s": 1
+    },
+    {
+     "c": "E0206",
+     "n": "Física General II",
+     "s": 2,
+     "r": [
+      "E0204",
+      "E0205"
+     ]
+    },
+    {
+     "c": "E0207",
+     "n": "Física Experimental II",
+     "s": 2,
+     "r": [
+      "E0204",
+      "E0205"
+     ]
+    },
+    {
+     "c": "E0203",
+     "n": "Análisis Matemático II",
+     "s": 3,
+     "r": [
+      "E0201",
+      "E0202"
+     ]
+    },
+    {
+     "c": "E0208",
+     "n": "Física General III",
+     "s": 3,
+     "r": [
+      "E0206",
+      "E0207"
+     ]
+    },
+    {
+     "c": "E0209",
+     "n": "Física Experimental III",
+     "s": 3,
+     "r": [
+      "E0206",
+      "E0207"
+     ]
+    },
+    {
+     "c": "S0201",
+     "n": "Física General IV",
+     "s": 4,
+     "r": [
+      "E0208",
+      "E0209"
+     ]
+    },
+    {
+     "c": "S0202",
+     "n": "Física Experimental IV",
+     "s": 4,
+     "r": [
+      "E0208",
+      "E0209"
+     ]
+    },
+    {
+     "c": "S0203",
+     "n": "Matemáticas Especiales I",
+     "s": 4,
+     "r": [
+      "E0203"
+     ]
+    },
+    {
+     "c": "S0204",
+     "n": "Física Macroscópica",
+     "s": 4,
+     "r": [
+      "E0206"
+     ]
+    },
+    {
+     "c": "S0205",
+     "n": "Mecánica Analítica",
+     "s": 5,
+     "r": [
+      "E0203",
+      "E0208",
+      "E0209"
+     ]
+    },
+    {
+     "c": "S0206",
+     "n": "Matemáticas Especiales II",
+     "s": 5,
+     "r": [
+      "S0203"
+     ]
+    },
+    {
+     "c": "S0207",
+     "n": "Electromagnetismo",
+     "s": 5,
+     "r": [
+      "E0208",
+      "E0209",
+      "S0203"
+     ]
+    },
+    {
+     "c": "S0208",
+     "n": "Experimentos Electromagnéticos",
+     "s": 5,
+     "r": [
+      "E0208",
+      "E0209",
+      "S0203"
+     ]
+    },
+    {
+     "c": "S0209",
+     "n": "Mecánica Cuántica I",
+     "s": 6,
+     "r": [
+      "S0201",
+      "S0202",
+      "S0205",
+      "S0207",
+      "S0208"
+     ]
+    },
+    {
+     "c": "S0210",
+     "n": "Experimentos Cuánticos I",
+     "s": 6,
+     "r": [
+      "S0201",
+      "S0202",
+      "S0205",
+      "S0207",
+      "S0208"
+     ]
+    },
+    {
+     "c": "OPT1",
+     "n": "Optativa",
+     "s": 6,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "OPT2",
+     "n": "Optativa",
+     "s": 6,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "OPT3",
+     "n": "Optativa",
+     "s": 6,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "S0211",
+     "n": "Mecánica Cuántica II",
+     "s": 7,
+     "r": [
+      "S0209",
+      "S0210"
+     ]
+    },
+    {
+     "c": "S0212",
+     "n": "Experimentos Cuánticos II",
+     "s": 7,
+     "r": [
+      "S0209",
+      "S0210"
+     ]
+    },
+    {
+     "c": "S0213",
+     "n": "Mecánica Estadística",
+     "s": 7,
+     "r": [
+      "S0204",
+      "S0209",
+      "S0210"
+     ]
+    },
+    {
+     "c": "OPT4",
+     "n": "Optativa",
+     "s": 8,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "OPT5",
+     "n": "Optativa",
+     "s": 8,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "OPT6",
+     "n": "Optativa",
+     "s": 8,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "OPT7",
+     "n": "Optativa",
+     "s": 8,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "S0214",
+     "n": "Trabajo Final",
+     "s": 9,
+     "a": 1
+    }
+   ],
+   "opt": [],
+   "hum": []
+  }
+ ]
+}
