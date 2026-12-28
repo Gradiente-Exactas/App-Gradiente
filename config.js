@@ -135,7 +135,7 @@ window.GRADIENTE = {
       "name": "Institucional",
       "color": "#475569",
       "icon": "building",
-      "desc": "Certificados, servicios y sistemas de la FI."
+      "desc": "Certificados, servicios y sistemas de la Facultad."
     },
     {
       "id": "Contacto",

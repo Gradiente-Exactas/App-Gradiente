@@ -24,7 +24,7 @@
   }, { passive: true });
   // solo links seguros: web, mail o rutas de la propia página (nada de javascript: ni data:)
   function safeUrl(u) { u = String(u || "").trim(); return /^(https?:\/\/|mailto:|#\/|\/[^\/])/i.test(u) ? u : ""; }
-  function catUrl(p) { return /^https?:\/\//i.test(p || "") ? p : (DATA.catedrasBase || "https://www1.ing.unlp.edu.ar/catedras/") + (p || ""); }
+  function catUrl(p) { return /^https?:\/\//i.test(p || "") ? p : (DATA.catedrasBase || "https://www.exactas.unlp.edu.ar/") + (p || ""); }
   function norm(s) { return String(s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase().trim(); }
   function getJSON(url) {
     return fetch(url, { cache: "no-cache" }).then(function (r) {
@@ -1006,7 +1006,7 @@
       }
       h += '<div class="cal-det"><p class="cal-det-k">' + head + "</p>" + (list.length ? list.slice(0, week ? 5 : 10).map(function (e) { return calEvRow(e, true); }).join("") : '<p class="cal-none">No hay fechas cargadas.</p>') + "</div>";
     }
-    h += '<p class="cal-src">Del <a href="' + esc(linkByMatch("Calendario ano lectivo completo") || "https://ing.unlp.edu.ar/institucional/calendario-ano-lectivo-completo/") + '" target="_blank" rel="noopener">calendario académico oficial</a>. Paros y avisos los carga Gradiente.</p>';
+    h += '<p class="cal-src">Del <a href="' + esc(linkByMatch("Calendario ano lectivo completo") || "https://www.exactas.unlp.edu.ar/") + '" target="_blank" rel="noopener">calendario académico oficial</a>. Paros y avisos los carga Gradiente.</p>';
     el.innerHTML = h;
     el.onclick = function (e) {
       var b = e.target.closest("button"); if (!b) return;
@@ -1141,7 +1141,7 @@
   }
   function igSection() {
     var ig = DATA.ig || {}, posts = (ig.posts || []).filter(function (p) { return p && p.code; });
-    var user = ig.user || "gradienteingenieriaunlp", url = "https://www.instagram.com/" + user + "/";
+    var user = ig.user || "gradiente.exactas", url = "https://www.instagram.com/" + user + "/";
     var h = '<section class="hsec igs" aria-labelledby="igT"><div class="igs-head"><span class="soc soc--ig igs-av"><span class="soc-ic">' + ic("ig") + "</span></span>" +
       '<div><p class="hsec-k">En Instagram</p><h2 class="hsec-t" id="igT">@' + esc(user) + "</h2></div>" +
       '<div class="igs-nav"><button class="iconBtn iconBtn--sm igs-prev" type="button" data-ig-nav="-1" aria-label="Anteriores">' + ic("chev") + "</button>" +
@@ -2369,12 +2369,12 @@
     } else if (x.k !== "slot") h += '<p class="sj-none">' + ic("check") + "Sin correlativas: se puede cursar desde el principio.</p>";
 
     // atajos: apuntes, cátedra, aula virtual y plan oficial
-    var tiles = [], nb = DATA.nube && DATA.nube[x.c], cat = DATA.catedras && DATA.catedras[x.c], base = DATA.catedrasBase || "https://www1.ing.unlp.edu.ar/catedras/";
+    var tiles = [], nb = DATA.nube && DATA.nube[x.c], cat = DATA.catedras && DATA.catedras[x.c], base = DATA.catedrasBase || "https://www.exactas.unlp.edu.ar/";
     var tile = function (href, icon, t, sub, cls) { return '<a class="sj-tile' + (cls ? " " + cls : "") + '" href="' + esc(href) + '" target="_blank" rel="noopener"><span class="sj-tile-ic">' + ic(icon) + "</span><strong>" + t + "</strong><small>" + sub + "</small></a>"; };
     if (x.k !== "slot" && x.k !== "afc") {
       if (nb) tiles.push(tile(nubeUrl(x.c), "folder", "Apuntes", nb.n + " archivo" + (nb.n === 1 ? "" : "s") + " en la nube", "sj-tile--nube"));
       if (cat) tiles.push(tile(catUrl(cat.p), "building", "Cátedra", "Docentes, horarios y programa", "sj-tile--cat"));
-      tiles.push(tile("https://www.asignaturas.ing.unlp.edu.ar/course/search.php?search=" + encodeURIComponent(subjName(x.c)), "book", "Aula virtual", "Portal de Asignaturas", "sj-tile--aula"));
+      tiles.push(tile("https://www.exactas.unlp.edu.ar/?s=" + encodeURIComponent(subjName(x.c)), "book", "Aula virtual", "Portal de Asignaturas", "sj-tile--aula"));
     }
     tiles.push(tile(c.official, "doc", "Plan oficial", "Web de la Facultad", "sj-tile--plan"));
     h += '<p class="pf-sec">Atajos</p><div class="sj-tiles">' + tiles.join("") + "</div>";
@@ -3199,13 +3199,13 @@
   }
   function subjName(code) { var s = subjectIndex().find(function (x) { return x.c === code; }); return s ? s.n : code; }
   function catedraBlock(code, compact) {
-    var cat = DATA.catedras[code], base = (DATA.catedrasBase || "https://www1.ing.unlp.edu.ar/catedras/");
+    var cat = DATA.catedras[code], base = (DATA.catedrasBase || "https://www.exactas.unlp.edu.ar/");
     var h = "";
     if (cat && cat.m) h += mailCard({ label: compact ? "Mail de la cátedra" : "Contacto de la cátedra", mail: cat.m, note: compact ? "" : "Es el mail que la cátedra publica en su página." });
     else if (!compact) h += '<div class="dState">' + ic("help") + "<p>La cátedra no publicó un mail de contacto. Probá por su página o por el aula virtual.</p></div>";
     h += '<div class="helpLinks">';
     if (cat) h += '<a class="resRow" href="' + esc(catUrl(cat.p)) + '" target="_blank" rel="noopener"><span class="resRow-t"><strong>Página de la cátedra</strong><small>Docentes, horarios, programa y novedades</small></span>' + ic("ext") + "</a>";
-    h += '<a class="resRow" href="https://www.asignaturas.ing.unlp.edu.ar/course/search.php?search=' + encodeURIComponent(subjName(code)) + '" target="_blank" rel="noopener"><span class="resRow-t"><strong>Aula virtual</strong><small>Buscarla en el Portal de Asignaturas</small></span>' + ic("ext") + "</a>";
+    h += '<a class="resRow" href="https://www.exactas.unlp.edu.ar/?s=' + encodeURIComponent(subjName(code)) + '" target="_blank" rel="noopener"><span class="resRow-t"><strong>Aula virtual</strong><small>Buscarla en el Portal de Asignaturas</small></span>' + ic("ext") + "</a>";
     h += "</div>";
     return h;
   }
@@ -3375,13 +3375,13 @@
       badge: function (c) { return c.fixed ? "Corregida" : ""; },
       text: function (c) { return c.code + " " + c.n + " " + c.m; },
       fields: function (c) {
-        var base = DATA.catedrasBase || "https://www1.ing.unlp.edu.ar/catedras/";
+        var base = DATA.catedrasBase || "https://www.exactas.unlp.edu.ar/";
         return '<p class="ed-hint">' + esc(c.code) + (c.n ? " · " + esc(c.n) : "") + "</p>" +
           edF("page", "Página de la cátedra", c.p ? (/^https?:/.test(c.p) ? c.p : base + c.p) : "", 'type="url" inputmode="url" maxlength="200" placeholder="' + esc(base) + '"') +
-          edF("mail", "Mail de la cátedra", c.m, 'type="email" inputmode="email" maxlength="120" placeholder="catedra@ing.unlp.edu.ar"');
+          edF("mail", "Mail de la cátedra", c.m, 'type="email" inputmode="email" maxlength="120" placeholder="catedra@exactas.unlp.edu.ar"');
       },
       read: function (f, c) {
-        var base = DATA.catedrasBase || "https://www1.ing.unlp.edu.ar/catedras/", pg = f.page.value.trim();
+        var base = DATA.catedrasBase || "https://www.exactas.unlp.edu.ar/", pg = f.page.value.trim();
         return { code: c.code, page: pg.indexOf(base) === 0 ? pg.slice(base.length) : pg || null, mail: f.mail.value.trim() || null };
       },
       check: function (r) { if (r.mail && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(r.mail)) return "Ese mail no parece válido."; },
