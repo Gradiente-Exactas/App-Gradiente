@@ -597,7 +597,7 @@
     if (!routes[r.name]) r.name = "home";
     closeSheet(); hideFocusBar(); hideToast();
     $all("[data-nav]").forEach(function (a) { if (a.dataset.nav === r.name) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
-    var titles = { consultas: "Consultas · Gradiente", home: "Gradiente · Exactas UNLP", plan: "Mi plan · Gradiente", recursos: "Recursos · Gradiente", mesita: "Mesita en Electro · Gradiente", nosotros: "Quiénes somos · Gradiente", privacidad: "Privacidad · Gradiente" };
+    var titles = { consultas: "Consultas · Gradiente", home: "Gradiente · Exactas UNLP", plan: "Mi plan · Gradiente", recursos: "Recursos · Gradiente", mesita: "Mesita en Química · Gradiente", nosotros: "Quiénes somos · Gradiente", privacidad: "Privacidad · Gradiente" };
     setTitle(titles[r.name]);
     var changed = ui.lastRoute !== r.name;
     ui.lastRoute = r.name;
@@ -2132,7 +2132,7 @@
   /* ---------------- selector de carrera ---------------- */
   function renderCareerPicker() {
     var html = '<div class="wrap page"><div class="pickerTop"><p class="kicker">Plan de estudios</p>' + (career() ? '<a class="btn btn--sm" href="#/plan">' + ic("chev") + "Volver a " + esc(career().short) + "</a>" : "") + '</div><h1 class="h1">Elegí tu carrera</h1>' +
-      '<p class="lead">Está el plan de Física de Exactas UNLP con sus correlativas. Tu progreso queda guardado en este dispositivo y podés tener varias carreras a la vez.</p>' +
+      '<p class="lead">Están los planes de Exactas UNLP con sus correlativas. Tu progreso queda guardado en este dispositivo y podés tener varias carreras a la vez.</p>' +
       '<p class="pickNote">' + ic("links") + "<span>Las materias con el mismo código se comparten: si aprobás Matemática A en una carrera, cuenta en todas las que la tienen.</span></p><div class=\"careerPick\">";
     DATA.plans.careers.forEach(function (c) {
       var p = careerPct(c), cur = c.id === S.career;
@@ -3265,7 +3265,7 @@
       '<div class="kit-b"><p class="kit-k">Kit</p><h3 class="kit-t">' + (n ? "<b>" + n + "</b> " : "") + esc(name) + "</h3>" +
       (items.length ? '<ul class="kit-items' + (items.length > 4 ? " is-cols" : "") + '">' + items.map(function (it) { return "<li>" + esc(it) + "</li>"; }).join("") + "</ul>" : "") +
       '<div class="kit-foot"><span class="kit-price">' + esc(p.price) + '</span><span class="kit-seal" aria-label="' + esc(p.label || "Kit Gradiente") + '">' + ic("nabla") + "<small>" + esc(p.label || "Kit Gradiente") + "</small></span></div>" +
-      '<p class="kit-pick">' + ic("pin") + "Retirás en la mesita · Electro</p></div></article>";
+      '<p class="kit-pick">' + ic("pin") + "Retirás en la mesita · Química</p></div></article>";
   }
   function kiStaff() { return isStaff() && DATA.kiosco && DATA.kiosco.live; }
   function kiEdit(p) { return kiStaff() && p.id ? '<button type="button" class="ki-edit" data-ki-edit="' + esc(p.id) + '" aria-label="Editar ' + esc(p.name || p.title) + '">' + ic("edit") + "</button>" + (p.active === false ? '<span class="ki-flag">Oculto</span>' : "") : ""; }
@@ -3277,8 +3277,8 @@
       if (fresh && DATA.kiosco) DATA.kiosco.staff = true;
       var K = DATA.kiosco;
       var cats = []; K.productos.forEach(function (p) { if (p.category && cats.indexOf(p.category) < 0) cats.push(p.category); });
-      var html = '<div class="wrap page"><header class="shopHead"><h1 class="h1">Mesita en Electro</h1><p class="shopHead-sub">Librería a precio estudiante</p>' +
-        '<p class="shopHead-p">Kits de cuadernos y útiles sueltos. Pasá a buscar el tuyo por la mesita de Gradiente, en el edificio de Electro.</p></header>';
+      var html = '<div class="wrap page"><header class="shopHead"><h1 class="h1">Mesita en Química</h1><p class="shopHead-sub">Productos a precios compañeros</p>' +
+        '<p class="shopHead-p">Emprendimientos de compañeros que se acercan a vender a la mesita de Gradiente, y algo para merendar.</p></header>';
       if (K.promos.length) html += '<div class="kits" id="kits">' + K.promos.map(function (p) { return promoCard(p, false); }).join("") + "</div>" +
         (K.promos.length > 1 ? '<div class="kits-dots" aria-hidden="true">' + K.promos.map(function (p, i) { return "<i" + (i ? "" : ' class="is-on"') + "></i>"; }).join("") + "</div>" : "");
       if (kiStaff()) html += '<div class="ki-bar"><span>' + ic("edit") + "<b>Modo equipo</b> · tocá el lápiz para editar o cambiar precios</span>" +
@@ -3640,7 +3640,7 @@
     var cats = []; ((DATA.kiosco || {}).productos || []).forEach(function (p) { if (p.category && cats.indexOf(p.category) < 0) cats.push(p.category); });
     var view = function () {
       var kit = r.kind === "kit";
-      return mHead(it ? "Editar " + (kit ? "kit" : "producto") : kit ? "Nuevo kit" : "Nuevo producto", "Mesita en Electro", "shop") +
+      return mHead(it ? "Editar " + (kit ? "kit" : "producto") : kit ? "Nuevo kit" : "Nuevo producto", "Mesita en Química", "shop") +
         '<form class="ac-form ki-form" data-ki-form novalidate>' +
         (it ? "" : '<div class="pal-seg" role="group" aria-label="Tipo"><button type="button" data-ki-kind="producto" aria-pressed="' + !kit + '">Producto</button><button type="button" data-ki-kind="kit" aria-pressed="' + kit + '">Kit</button></div>') +
         '<label class="ac-f"><span>Nombre</span><input name="name" maxlength="80" required value="' + esc(r.name) + '" placeholder="' + (kit ? "Kit 2 cuadernos" : "Lapicera") + '"></label>' +

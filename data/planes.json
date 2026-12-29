@@ -259,6 +259,2225 @@
    ],
    "opt": [],
    "hum": []
+  },
+  {
+   "id": "farmacia",
+   "name": "Farmacia",
+   "short": "Farmacia",
+   "plan": "2024",
+   "info": "https://www.exactas.unlp.edu.ar/uploads/docs/farmacia__plan_2024-2.pdf",
+   "official": "https://www.exactas.unlp.edu.ar/uploads/docs/farmacia__plan_2024-2.pdf",
+   "courses": [
+    {
+     "c": "A0201",
+     "n": "Álgebra, Cálculo Numérico y Geometría Analítica",
+     "s": 1
+    },
+    {
+     "c": "A0202",
+     "n": "Análisis Matemático I",
+     "s": 1
+    },
+    {
+     "c": "A0203",
+     "n": "Introducción a la Química",
+     "s": 1
+    },
+    {
+     "c": "A0204",
+     "n": "Física I",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202"
+     ]
+    },
+    {
+     "c": "A0205",
+     "n": "Análisis Matemático II",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202"
+     ]
+    },
+    {
+     "c": "A0206",
+     "n": "Química General",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202",
+      "A0203"
+     ]
+    },
+    {
+     "c": "AEFI",
+     "n": "Ámbitos de Ejercicio Farmacéutico I",
+     "s": 2
+    },
+    {
+     "c": "A0207",
+     "n": "Física II",
+     "s": 3,
+     "r": [
+      "A0204",
+      "A0205"
+     ]
+    },
+    {
+     "c": "A0208",
+     "n": "Biología",
+     "s": 3,
+     "r": [
+      "A0203"
+     ]
+    },
+    {
+     "c": "A0209",
+     "n": "Química Inorgánica",
+     "s": 3,
+     "r": [
+      "A0206"
+     ]
+    },
+    {
+     "c": "A0210",
+     "n": "Análisis de Datos",
+     "s": 3,
+     "r": [
+      "A0205",
+      "A0206"
+     ]
+    },
+    {
+     "c": "A0211",
+     "n": "Fisicoquímica",
+     "s": 4,
+     "r": [
+      "A0207",
+      "A0209",
+      "A0210"
+     ]
+    },
+    {
+     "c": "A0212",
+     "n": "Química Orgánica I",
+     "s": 4,
+     "r": [
+      "A0209"
+     ]
+    },
+    {
+     "c": "A0213",
+     "n": "Química Analítica",
+     "s": 4,
+     "r": [
+      "A0209",
+      "A0210"
+     ]
+    },
+    {
+     "c": "AEFII",
+     "n": "Ámbitos de Ejercicio Farmacéutico II",
+     "s": 4,
+     "r": [
+      "AEFI"
+     ]
+    },
+    {
+     "c": "U0211",
+     "n": "Inglés Científico Técnico",
+     "s": 4,
+     "r": [
+      "A0207",
+      "A0208",
+      "A0209",
+      "A0210"
+     ]
+    },
+    {
+     "c": "U0212",
+     "n": "Química Orgánica II",
+     "s": 5,
+     "r": [
+      "A0212"
+     ]
+    },
+    {
+     "c": "U0213",
+     "n": "Química Analítica Instrumental",
+     "s": 5,
+     "r": [
+      "A0213"
+     ]
+    },
+    {
+     "c": "U0201",
+     "n": "Anatomía e Histología",
+     "s": 5,
+     "r": [
+      "A0208"
+     ]
+    },
+    {
+     "c": "F0201",
+     "n": "Farmacobotánica",
+     "s": 5,
+     "r": [
+      "A0208",
+      "A0212"
+     ]
+    },
+    {
+     "c": "F0202",
+     "n": "Farmacognosia",
+     "s": 6,
+     "r": [
+      "U0212",
+      "U0213",
+      "F0201"
+     ]
+    },
+    {
+     "c": "U0202",
+     "n": "Química Biológica",
+     "s": 6,
+     "r": [
+      "A0208",
+      "U0212"
+     ]
+    },
+    {
+     "c": "F0216",
+     "n": "Fisiología",
+     "s": 6,
+     "r": [
+      "U0201"
+     ]
+    },
+    {
+     "c": "U0205",
+     "n": "Diseño de Experimentos",
+     "s": 6,
+     "r": [
+      "A0213"
+     ]
+    },
+    {
+     "c": "AEFIII",
+     "n": "Ámbitos de Ejercicio Farmacéutico III",
+     "s": 6,
+     "r": [
+      "AEFII"
+     ]
+    },
+    {
+     "c": "F0203",
+     "n": "Fisiopatología",
+     "s": 7,
+     "r": [
+      "U0202",
+      "F0216"
+     ]
+    },
+    {
+     "c": "U0204",
+     "n": "Microbiología General",
+     "s": 7,
+     "r": [
+      "U0202"
+     ]
+    },
+    {
+     "c": "F0204",
+     "n": "Biofarmacia y Farmacocinética",
+     "s": 7,
+     "r": [
+      "U0205",
+      "F0216",
+      "AEFIII"
+     ]
+    },
+    {
+     "c": "F0205",
+     "n": "Farmacología I",
+     "s": 8,
+     "r": [
+      "F0203",
+      "F0204"
+     ]
+    },
+    {
+     "c": "F0206",
+     "n": "Nutrición y Bromatología",
+     "s": 8,
+     "r": [
+      "U0202",
+      "F0216"
+     ]
+    },
+    {
+     "c": "F0207",
+     "n": "Tecnología Farmacéutica I",
+     "s": 8,
+     "r": [
+      "A0211",
+      "F0204"
+     ]
+    },
+    {
+     "c": "INMU",
+     "n": "Inmunología General y Aplicada",
+     "s": 8,
+     "r": [
+      "U0204",
+      "F0216"
+     ]
+    },
+    {
+     "c": "F0208",
+     "n": "Farmacología II",
+     "s": 9,
+     "r": [
+      "U0204",
+      "F0205"
+     ]
+    },
+    {
+     "c": "F0209",
+     "n": "Higiene y Salud Pública",
+     "s": 9,
+     "r": [
+      "F0203",
+      "U0204"
+     ]
+    },
+    {
+     "c": "F0210",
+     "n": "Química Medicinal",
+     "s": 9,
+     "r": [
+      "A0211",
+      "F0202",
+      "F0205"
+     ]
+    },
+    {
+     "c": "BIOF",
+     "n": "Biotecnología Farmacéutica",
+     "s": 9,
+     "r": [
+      "U0204",
+      "F0207"
+     ]
+    },
+    {
+     "c": "F0212",
+     "n": "Tecnología Farmacéutica II",
+     "s": 10,
+     "r": [
+      "F0207"
+     ]
+    },
+    {
+     "c": "F0213",
+     "n": "Control de Calidad de Medicamentos",
+     "s": 10,
+     "r": [
+      "F0207",
+      "U0205",
+      "U0212",
+      "U0213"
+     ]
+    },
+    {
+     "c": "F0214",
+     "n": "Farmacia Clínica y Asistencial",
+     "s": 10,
+     "r": [
+      "F0204",
+      "F0208"
+     ]
+    },
+    {
+     "c": "TOXF",
+     "n": "Toxicología Farmacéutica",
+     "s": 11,
+     "r": [
+      "F0205",
+      "F0208"
+     ]
+    },
+    {
+     "c": "F0211",
+     "n": "Economía y Legislación Farmacéutica",
+     "s": 11,
+     "r": [
+      "F0205",
+      "F0207"
+     ]
+    },
+    {
+     "c": "F0215",
+     "n": "Práctica Farmacéutica",
+     "s": 11,
+     "r": [
+      "F0209",
+      "F0212",
+      "F0213",
+      "F0214"
+     ]
+    },
+    {
+     "c": "OPT1",
+     "n": "Optativa",
+     "s": 11,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "OPT2",
+     "n": "Optativa",
+     "s": 11,
+     "k": "slot",
+     "pool": "opt"
+    }
+   ],
+   "opt": [],
+   "hum": []
+  },
+  {
+   "id": "lic-biotecnologia",
+   "name": "Licenciatura en Biotecnología y Biología Molecular",
+   "short": "Biotecnología y Biología Molecular",
+   "plan": "2002",
+   "info": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_biotecnologia_y_biologia_molecular__plan_2002_.pdf",
+   "official": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_biotecnologia_y_biologia_molecular__plan_2002_.pdf",
+   "courses": [
+    {
+     "c": "A0201",
+     "n": "Álgebra, Cálculo Numérico y Geometría Analítica",
+     "s": 1
+    },
+    {
+     "c": "A0202",
+     "n": "Análisis Matemático I",
+     "s": 1
+    },
+    {
+     "c": "A0203",
+     "n": "Introducción a la Química",
+     "s": 1
+    },
+    {
+     "c": "A0204",
+     "n": "Física I",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202"
+     ]
+    },
+    {
+     "c": "A0205",
+     "n": "Análisis Matemático II",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202"
+     ]
+    },
+    {
+     "c": "A0206",
+     "n": "Química General",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202",
+      "A0203"
+     ]
+    },
+    {
+     "c": "A0207",
+     "n": "Física II",
+     "s": 3,
+     "r": [
+      "A0204",
+      "A0205"
+     ]
+    },
+    {
+     "c": "A0208",
+     "n": "Biología",
+     "s": 3,
+     "r": [
+      "A0203"
+     ]
+    },
+    {
+     "c": "A0209",
+     "n": "Química Inorgánica",
+     "s": 3,
+     "r": [
+      "A0206"
+     ]
+    },
+    {
+     "c": "A0210",
+     "n": "Análisis de Datos",
+     "s": 3,
+     "r": [
+      "A0205",
+      "A0206"
+     ]
+    },
+    {
+     "c": "A0211",
+     "n": "Fisicoquímica",
+     "s": 4,
+     "r": [
+      "A0207",
+      "A0209",
+      "A0210"
+     ]
+    },
+    {
+     "c": "A0212",
+     "n": "Química Orgánica I",
+     "s": 4,
+     "r": [
+      "A0209"
+     ]
+    },
+    {
+     "c": "A0213",
+     "n": "Química Analítica",
+     "s": 4,
+     "r": [
+      "A0209",
+      "A0210"
+     ]
+    },
+    {
+     "c": "U0206",
+     "n": "Bioquímica I",
+     "s": 5,
+     "r": [
+      "A0208",
+      "A0212",
+      "A0213"
+     ]
+    },
+    {
+     "c": "U0212",
+     "n": "Química Orgánica II",
+     "s": 5,
+     "r": [
+      "A0212"
+     ]
+    },
+    {
+     "c": "U0213",
+     "n": "Química Analítica Instrumental",
+     "s": 5,
+     "r": [
+      "A0210",
+      "A0213"
+     ]
+    },
+    {
+     "c": "U0204",
+     "n": "Microbiología General",
+     "s": 6,
+     "r": [
+      "U0206"
+     ]
+    },
+    {
+     "c": "U0207",
+     "n": "Bioquímica II",
+     "s": 6,
+     "r": [
+      "U0206",
+      "U0212"
+     ]
+    },
+    {
+     "c": "U0210",
+     "n": "Fenómenos de Transporte",
+     "s": 6,
+     "r": [
+      "A0211"
+     ]
+    },
+    {
+     "c": "ING",
+     "n": "Inglés Científico Técnico",
+     "s": 6
+    },
+    {
+     "c": "U0208",
+     "n": "Biofisicoquímica",
+     "s": 7,
+     "r": [
+      "U0206",
+      "U0213"
+     ]
+    },
+    {
+     "c": "U0209",
+     "n": "Bioquímica III",
+     "s": 7,
+     "r": [
+      "U0206"
+     ]
+    },
+    {
+     "c": "T0202",
+     "n": "Fisiología Animal",
+     "s": 7,
+     "r": [
+      "U0207"
+     ]
+    },
+    {
+     "c": "T0205",
+     "n": "Biología Vegetal",
+     "s": 7,
+     "r": [
+      "U0207"
+     ]
+    },
+    {
+     "c": "T0203",
+     "n": "Biología Celular Molecular",
+     "s": 8,
+     "r": [
+      "U0207"
+     ]
+    },
+    {
+     "c": "T0204",
+     "n": "Ingeniería Genética",
+     "s": 8,
+     "r": [
+      "U0207",
+      "U0209"
+     ]
+    },
+    {
+     "c": "T0206",
+     "n": "Biotecnología I",
+     "s": 8,
+     "r": [
+      "U0204",
+      "U0207"
+     ]
+    },
+    {
+     "c": "T0207",
+     "n": "Biotecnología II",
+     "s": 9,
+     "r": [
+      "U0210",
+      "T0206"
+     ]
+    },
+    {
+     "c": "T0208",
+     "n": "Biotecnología de Organismos Superiores",
+     "s": 9,
+     "r": [
+      "T0202",
+      "T0204",
+      "T0205"
+     ]
+    },
+    {
+     "c": "T0209",
+     "n": "Ingeniería Metabólica",
+     "s": 9,
+     "r": [
+      "U0209",
+      "T0206"
+     ]
+    },
+    {
+     "c": "T0210",
+     "n": "Bioética y Bioseguridad",
+     "s": 9,
+     "r": [
+      "U0204",
+      "U0209"
+     ]
+    },
+    {
+     "c": "T0211",
+     "n": "Laboratorio de Procesos Biotecnológicos",
+     "s": 10,
+     "r": [
+      "T0202",
+      "T0203",
+      "T0204",
+      "T0206"
+     ]
+    },
+    {
+     "c": "OPT1",
+     "n": "Optativa",
+     "s": 10,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "OPT2",
+     "n": "Optativa",
+     "s": 10,
+     "k": "slot",
+     "pool": "opt"
+    }
+   ],
+   "opt": [],
+   "hum": []
+  },
+  {
+   "id": "lic-alimentos",
+   "name": "Licenciatura en Ciencia y Tecnología de Alimentos",
+   "short": "Ciencia y Tecnología de Alimentos",
+   "plan": "2002",
+   "info": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_ciencia_y_tecnologia_de_alimentos__plan_2002_.pdf",
+   "official": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_ciencia_y_tecnologia_de_alimentos__plan_2002_.pdf",
+   "courses": [
+    {
+     "c": "A0201",
+     "n": "Álgebra, Cálculo Numérico y Geometría Analítica",
+     "s": 1
+    },
+    {
+     "c": "A0202",
+     "n": "Análisis Matemático I",
+     "s": 1
+    },
+    {
+     "c": "A0203",
+     "n": "Introducción a la Química",
+     "s": 1
+    },
+    {
+     "c": "A0204",
+     "n": "Física I",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202"
+     ]
+    },
+    {
+     "c": "A0205",
+     "n": "Análisis Matemático II",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202"
+     ]
+    },
+    {
+     "c": "A0206",
+     "n": "Química General",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202",
+      "A0203"
+     ]
+    },
+    {
+     "c": "A0207",
+     "n": "Física II",
+     "s": 3,
+     "r": [
+      "A0204",
+      "A0205"
+     ]
+    },
+    {
+     "c": "A0208",
+     "n": "Biología",
+     "s": 3,
+     "r": [
+      "A0203"
+     ]
+    },
+    {
+     "c": "A0209",
+     "n": "Química Inorgánica",
+     "s": 3,
+     "r": [
+      "A0206"
+     ]
+    },
+    {
+     "c": "A0210",
+     "n": "Análisis de Datos",
+     "s": 3,
+     "r": [
+      "A0205",
+      "A0206"
+     ]
+    },
+    {
+     "c": "A0211",
+     "n": "Fisicoquímica",
+     "s": 4,
+     "r": [
+      "A0207",
+      "A0209",
+      "A0210"
+     ]
+    },
+    {
+     "c": "A0212",
+     "n": "Química Orgánica I",
+     "s": 4,
+     "r": [
+      "A0209"
+     ]
+    },
+    {
+     "c": "A0213",
+     "n": "Química Analítica",
+     "s": 4,
+     "r": [
+      "A0209",
+      "A0210"
+     ]
+    },
+    {
+     "c": "U0206",
+     "n": "Bioquímica I",
+     "s": 5,
+     "r": [
+      "A0208",
+      "A0212",
+      "A0213"
+     ]
+    },
+    {
+     "c": "U0212",
+     "n": "Química Orgánica II",
+     "s": 5,
+     "r": [
+      "A0212"
+     ]
+    },
+    {
+     "c": "U0213",
+     "n": "Química Analítica Instrumental",
+     "s": 5,
+     "r": [
+      "A0213"
+     ]
+    },
+    {
+     "c": "U0204",
+     "n": "Microbiología General",
+     "s": 6,
+     "r": [
+      "A0208",
+      "U0206"
+     ]
+    },
+    {
+     "c": "L0201",
+     "n": "Bioquímica II",
+     "s": 6,
+     "r": [
+      "U0206"
+     ]
+    },
+    {
+     "c": "U0210",
+     "n": "Fenómenos de Transporte",
+     "s": 6,
+     "r": [
+      "A0211"
+     ]
+    },
+    {
+     "c": "U0205",
+     "n": "Diseño de Experimentos",
+     "s": 7,
+     "r": [
+      "A0210",
+      "A0211",
+      "U0213"
+     ]
+    },
+    {
+     "c": "L0202",
+     "n": "Propiedades Físicas y Químicas de Alimentos I",
+     "s": 7,
+     "r": [
+      "U0210",
+      "U0212"
+     ]
+    },
+    {
+     "c": "L0203",
+     "n": "Operaciones y Procesos de Separación",
+     "s": 7,
+     "r": [
+      "A0211",
+      "U0210"
+     ]
+    },
+    {
+     "c": "L0204",
+     "n": "Alimentos y Salud",
+     "s": 7,
+     "r": [
+      "U0206"
+     ]
+    },
+    {
+     "c": "L0205",
+     "n": "Propiedades Físicas y Químicas de Alimentos II",
+     "s": 8,
+     "r": [
+      "L0202"
+     ]
+    },
+    {
+     "c": "L0206",
+     "n": "Procesamiento de Alimentos I",
+     "s": 8,
+     "r": [
+      "L0202",
+      "L0203"
+     ]
+    },
+    {
+     "c": "L0207",
+     "n": "Análisis de Alimentos",
+     "s": 8,
+     "r": [
+      "U0213",
+      "L0202"
+     ]
+    },
+    {
+     "c": "L0208",
+     "n": "Microbiología de Alimentos",
+     "s": 8,
+     "r": [
+      "U0204",
+      "L0201"
+     ]
+    },
+    {
+     "c": "L0209",
+     "n": "Procesamiento de Alimentos II",
+     "s": 9,
+     "r": [
+      "L0206"
+     ]
+    },
+    {
+     "c": "L0210",
+     "n": "Calidad e Higiene de Alimentos",
+     "s": 9,
+     "r": [
+      "L0205",
+      "L0206",
+      "L0207"
+     ]
+    },
+    {
+     "c": "L0211",
+     "n": "Evaluación Económica y Planeamiento Industrial",
+     "s": 9,
+     "r": [
+      "L0206"
+     ]
+    },
+    {
+     "c": "L0212",
+     "n": "Bioindustrias Alimentarias",
+     "s": 9,
+     "r": [
+      "L0206",
+      "L0208"
+     ]
+    },
+    {
+     "c": "L0214",
+     "n": "Toxicología de Alimentos",
+     "s": 10,
+     "r": [
+      "L0201",
+      "L0204",
+      "L0205"
+     ]
+    },
+    {
+     "c": "L0215",
+     "n": "Industrias Alimentarias",
+     "s": 10,
+     "r": [
+      "L0207",
+      "L0209"
+     ]
+    },
+    {
+     "c": "L0216",
+     "n": "Trabajo Final",
+     "s": 10
+    },
+    {
+     "c": "OPT1",
+     "n": "Optativa",
+     "s": 10,
+     "k": "slot",
+     "pool": "opt"
+    }
+   ],
+   "opt": [],
+   "hum": []
+  },
+  {
+   "id": "lic-fisica-medica",
+   "name": "Licenciatura en Física Médica",
+   "short": "Física Médica",
+   "plan": "2002",
+   "info": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_fisica_medica__plan_2002_.pdf",
+   "official": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_fisica_medica__plan_2002_.pdf",
+   "courses": [
+    {
+     "c": "E0204",
+     "n": "Física General I",
+     "s": 1
+    },
+    {
+     "c": "E0205",
+     "n": "Física Experimental I",
+     "s": 1
+    },
+    {
+     "c": "D0101",
+     "n": "Álgebra",
+     "s": 1
+    },
+    {
+     "c": "D0102",
+     "n": "Análisis Matemático I",
+     "s": 1
+    },
+    {
+     "c": "E0206",
+     "n": "Física General II",
+     "s": 2,
+     "r": [
+      "E0204",
+      "E0205"
+     ]
+    },
+    {
+     "c": "E0207",
+     "n": "Física Experimental II",
+     "s": 2,
+     "r": [
+      "E0204",
+      "E0205"
+     ]
+    },
+    {
+     "c": "D0103",
+     "n": "Análisis Matemático II",
+     "s": 2,
+     "r": [
+      "D0101",
+      "D0102"
+     ]
+    },
+    {
+     "c": "D0201",
+     "n": "Química I",
+     "s": 2,
+     "r": [
+      "D0101",
+      "D0102"
+     ]
+    },
+    {
+     "c": "A0208",
+     "n": "Biología",
+     "s": 3,
+     "r": [
+      "D0201"
+     ]
+    },
+    {
+     "c": "E0208",
+     "n": "Física General III",
+     "s": 3,
+     "r": [
+      "E0206",
+      "E0207"
+     ]
+    },
+    {
+     "c": "E0209",
+     "n": "Física Experimental III",
+     "s": 3,
+     "r": [
+      "E0206",
+      "E0207"
+     ]
+    },
+    {
+     "c": "D0202",
+     "n": "Química II",
+     "s": 3,
+     "r": [
+      "D0201"
+     ]
+    },
+    {
+     "c": "D0203",
+     "n": "Electromagnetismo",
+     "s": 4,
+     "r": [
+      "E0208",
+      "E0209",
+      "D0103"
+     ]
+    },
+    {
+     "c": "D0204",
+     "n": "Computación",
+     "s": 4,
+     "r": [
+      "D0103",
+      "E0208"
+     ]
+    },
+    {
+     "c": "D0205",
+     "n": "Matemáticas Especiales",
+     "s": 4,
+     "r": [
+      "D0103"
+     ]
+    },
+    {
+     "c": "D0206",
+     "n": "Química III",
+     "s": 4,
+     "r": [
+      "A0208",
+      "D0202"
+     ]
+    },
+    {
+     "c": "U0201",
+     "n": "Anatomía e Histología",
+     "s": 5,
+     "r": [
+      "A0208"
+     ]
+    },
+    {
+     "c": "D0207",
+     "n": "Física Cuántica",
+     "s": 5,
+     "r": [
+      "D0203",
+      "D0205"
+     ]
+    },
+    {
+     "c": "D0208",
+     "n": "Probabilidades y Estadística",
+     "s": 5,
+     "r": [
+      "D0204"
+     ]
+    },
+    {
+     "c": "D0209",
+     "n": "Electrónica",
+     "s": 5,
+     "r": [
+      "E0208",
+      "D0205"
+     ]
+    },
+    {
+     "c": "U0203",
+     "n": "Fisiología",
+     "s": 6,
+     "r": [
+      "U0201"
+     ]
+    },
+    {
+     "c": "D0210",
+     "n": "Física Estadística",
+     "s": 6,
+     "r": [
+      "D0203",
+      "D0205",
+      "D0208"
+     ]
+    },
+    {
+     "c": "D0212",
+     "n": "El núcleo y sus radiaciones",
+     "s": 6,
+     "r": [
+      "D0207"
+     ]
+    },
+    {
+     "c": "D0213",
+     "n": "Análisis de Señales",
+     "s": 6,
+     "r": [
+      "D0205",
+      "D0208"
+     ]
+    },
+    {
+     "c": "D0214",
+     "n": "Biofísica",
+     "s": 7,
+     "a": 1,
+     "r": [
+      "D0206",
+      "D0210",
+      "U0203"
+     ]
+    },
+    {
+     "c": "D0215",
+     "n": "Física de la Salud",
+     "s": 7,
+     "r": [
+      "D0212"
+     ]
+    },
+    {
+     "c": "D0216",
+     "n": "Radiobiología y Dosimetría",
+     "s": 7,
+     "r": [
+      "U0203",
+      "D0212"
+     ]
+    },
+    {
+     "c": "D0217",
+     "n": "Física de la Radioterapia",
+     "s": 7,
+     "r": [
+      "D0212"
+     ]
+    },
+    {
+     "c": "D0218",
+     "n": "Laboratorio en Física de la Radiación",
+     "s": 7,
+     "r": [
+      "D0212"
+     ]
+    },
+    {
+     "c": "D0219",
+     "n": "Técnicas en Radioanálisis",
+     "s": 8,
+     "r": [
+      "D0206",
+      "D0212"
+     ]
+    },
+    {
+     "c": "D0220",
+     "n": "Física de la Medicina Nuclear",
+     "s": 8,
+     "r": [
+      "D0215",
+      "D0216"
+     ]
+    },
+    {
+     "c": "D0221",
+     "n": "Fundamentos de Láser",
+     "s": 8,
+     "r": [
+      "D0207",
+      "D0210"
+     ]
+    },
+    {
+     "c": "D0222",
+     "n": "Física de las Imágenes Médicas",
+     "s": 8,
+     "r": [
+      "U0203",
+      "D0213"
+     ]
+    },
+    {
+     "c": "D0223",
+     "n": "Laboratorio (Medicina Nuclear o Imágenes)",
+     "s": 8
+    },
+    {
+     "c": "D0224",
+     "n": "Trabajo de Diploma",
+     "s": 9,
+     "a": 1,
+     "r": [
+      "D0214",
+      "D0215",
+      "D0216",
+      "D0217",
+      "D0218",
+      "D0219",
+      "D0220",
+      "D0221",
+      "D0222"
+     ]
+    },
+    {
+     "c": "OPT1",
+     "n": "Optativa",
+     "s": 9,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "OPT2",
+     "n": "Optativa",
+     "s": 9,
+     "k": "slot",
+     "pool": "opt"
+    }
+   ],
+   "opt": [],
+   "hum": []
+  },
+  {
+   "id": "lic-matematica",
+   "name": "Licenciatura en Matemática",
+   "short": "Matemática",
+   "plan": "2019",
+   "info": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_matematica__plan_2019_.pdf",
+   "official": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_matematica__plan_2019_.pdf",
+   "courses": [
+    {
+     "c": "E0201",
+     "n": "Análisis Matemático I",
+     "s": 1,
+     "a": 1
+    },
+    {
+     "c": "E0202",
+     "n": "Álgebra",
+     "s": 1,
+     "a": 1
+    },
+    {
+     "c": "E0203",
+     "n": "Análisis Matemático II",
+     "s": 3,
+     "r": [
+      "E0201",
+      "E0202"
+     ]
+    },
+    {
+     "c": "M0201",
+     "n": "Álgebra Lineal",
+     "s": 3,
+     "r": [
+      "E0202"
+     ]
+    },
+    {
+     "c": "M0202",
+     "n": "Complementos de Análisis",
+     "s": 4,
+     "r": [
+      "E0203"
+     ]
+    },
+    {
+     "c": "M0203",
+     "n": "Probabilidades",
+     "s": 4,
+     "r": [
+      "E0203"
+     ]
+    },
+    {
+     "c": "M0204",
+     "n": "Elementos de Matemática Aplicada",
+     "s": 4,
+     "r": [
+      "E0201",
+      "E0202"
+     ]
+    },
+    {
+     "c": "M0205",
+     "n": "Estructuras Algebraicas",
+     "s": 5,
+     "r": [
+      "M0201"
+     ]
+    },
+    {
+     "c": "M0206",
+     "n": "Medida e Integración",
+     "s": 5,
+     "r": [
+      "M0202"
+     ]
+    },
+    {
+     "c": "M0207",
+     "n": "Geometría Diferencial",
+     "s": 6,
+     "r": [
+      "M0201",
+      "M0202"
+     ]
+    },
+    {
+     "c": "M0208",
+     "n": "Funciones Analíticas",
+     "s": 6,
+     "r": [
+      "M0202"
+     ]
+    },
+    {
+     "c": "M0209",
+     "n": "Topología",
+     "s": 7,
+     "r": [
+      "M0202",
+      "M0205"
+     ]
+    },
+    {
+     "c": "OPT1",
+     "n": "Optativa",
+     "s": 7,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "OPT2",
+     "n": "Optativa",
+     "s": 7,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "M0211",
+     "n": "Análisis Funcional",
+     "s": 8,
+     "r": [
+      "M0201",
+      "M0206",
+      "M0208"
+     ]
+    },
+    {
+     "c": "M0213",
+     "n": "Ecuaciones Diferenciales",
+     "s": 9,
+     "r": [
+      "M0211"
+     ]
+    },
+    {
+     "c": "OPT3",
+     "n": "Optativa",
+     "s": 9,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "OPT4",
+     "n": "Optativa",
+     "s": 9,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "M0216",
+     "n": "Trabajo de Iniciación a la Investigación",
+     "s": 10
+    }
+   ],
+   "opt": [],
+   "hum": []
+  },
+  {
+   "id": "lic-optica",
+   "name": "Licenciatura en Óptica Ocular y Optometría",
+   "short": "Óptica Ocular y Optometría",
+   "plan": "2001",
+   "info": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_optica_ocular_y_optometria__plan_2001_.pdf",
+   "official": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_optica_ocular_y_optometria__plan_2001_.pdf",
+   "courses": [
+    {
+     "c": "A0201",
+     "n": "Álgebra, Cálculo Numérico y Geometría Analítica",
+     "s": 1
+    },
+    {
+     "c": "A0202",
+     "n": "Análisis Matemático I",
+     "s": 1
+    },
+    {
+     "c": "A0203",
+     "n": "Introducción a la Química",
+     "s": 1
+    },
+    {
+     "c": "A0204",
+     "n": "Física I",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202"
+     ]
+    },
+    {
+     "c": "A0205",
+     "n": "Análisis Matemático II",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202"
+     ]
+    },
+    {
+     "c": "A0206",
+     "n": "Química General",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202",
+      "A0203"
+     ]
+    },
+    {
+     "c": "A0207",
+     "n": "Física II",
+     "s": 3,
+     "r": [
+      "A0204",
+      "A0205"
+     ]
+    },
+    {
+     "c": "A0208",
+     "n": "Biología",
+     "s": 3,
+     "r": [
+      "A0203"
+     ]
+    },
+    {
+     "c": "P0201",
+     "n": "Óptica Oftálmica I",
+     "s": 3,
+     "r": [
+      "A0204",
+      "A0206"
+     ]
+    },
+    {
+     "c": "U0201",
+     "n": "Anatomía e Histología",
+     "s": 4,
+     "r": [
+      "A0208"
+     ]
+    },
+    {
+     "c": "P0202",
+     "n": "Óptica Oftálmica II",
+     "s": 4,
+     "r": [
+      "A0207",
+      "P0201"
+     ]
+    },
+    {
+     "c": "P0220",
+     "n": "Química Orgánica I",
+     "s": 4,
+     "r": [
+      "A0206"
+     ]
+    },
+    {
+     "c": "A0210",
+     "n": "Análisis de Datos",
+     "s": 5,
+     "r": [
+      "A0205",
+      "A0206"
+     ]
+    },
+    {
+     "c": "U0214",
+     "n": "Física III",
+     "s": 5,
+     "r": [
+      "A0207"
+     ]
+    },
+    {
+     "c": "P0221",
+     "n": "Química Orgánica II",
+     "s": 5,
+     "r": [
+      "P0220"
+     ]
+    },
+    {
+     "c": "P0222",
+     "n": "Microbiología General",
+     "s": 5,
+     "r": [
+      "A0208"
+     ]
+    },
+    {
+     "c": "U0203",
+     "n": "Fisiología",
+     "s": 6,
+     "r": [
+      "U0201",
+      "P0222"
+     ]
+    },
+    {
+     "c": "P0203",
+     "n": "Seminario de Legislación, Administración y Marketing",
+     "s": 6,
+     "r": [
+      "A0210"
+     ]
+    },
+    {
+     "c": "P0204",
+     "n": "Química Biológica",
+     "s": 6,
+     "r": [
+      "P0221",
+      "P0222"
+     ]
+    },
+    {
+     "c": "P0205",
+     "n": "Óptica Instrumental",
+     "s": 6,
+     "r": [
+      "A0205",
+      "A0210",
+      "P0202"
+     ]
+    },
+    {
+     "c": "P0206",
+     "n": "Contactología I",
+     "s": 7,
+     "r": [
+      "U0203",
+      "P0202",
+      "P0204"
+     ]
+    },
+    {
+     "c": "P0207",
+     "n": "Fisiopatología Ocular",
+     "s": 7,
+     "r": [
+      "U0203",
+      "P0222"
+     ]
+    },
+    {
+     "c": "P0208",
+     "n": "Optometría I",
+     "s": 7,
+     "r": [
+      "U0203",
+      "P0204"
+     ]
+    },
+    {
+     "c": "P0209",
+     "n": "Farmacología",
+     "s": 8,
+     "r": [
+      "P0208"
+     ]
+    },
+    {
+     "c": "P0210",
+     "n": "Higiene y Salud Pública",
+     "s": 8,
+     "r": [
+      "P0204",
+      "P0222"
+     ]
+    },
+    {
+     "c": "P0211",
+     "n": "Contactología II",
+     "s": 8,
+     "r": [
+      "P0206"
+     ]
+    },
+    {
+     "c": "P0212",
+     "n": "Optometría II",
+     "s": 9,
+     "r": [
+      "P0208",
+      "P0209"
+     ]
+    },
+    {
+     "c": "P0213",
+     "n": "Optometría Pediátrica y Geriátrica",
+     "s": 9,
+     "r": [
+      "P0208"
+     ]
+    },
+    {
+     "c": "P0214",
+     "n": "Ortóptica I",
+     "s": 9,
+     "r": [
+      "P0208"
+     ]
+    },
+    {
+     "c": "P0215",
+     "n": "Optometría Clínica I",
+     "s": 9,
+     "r": [
+      "P0207",
+      "P0208"
+     ]
+    },
+    {
+     "c": "P0216",
+     "n": "Optometría Clínica II",
+     "s": 10,
+     "r": [
+      "P0215"
+     ]
+    },
+    {
+     "c": "P0217",
+     "n": "Baja Visión",
+     "s": 10,
+     "r": [
+      "P0205",
+      "P0207",
+      "P0212"
+     ]
+    },
+    {
+     "c": "P0218",
+     "n": "Prótesis Ocular",
+     "s": 10,
+     "r": [
+      "P0207"
+     ]
+    },
+    {
+     "c": "P0219",
+     "n": "Ortóptica II",
+     "s": 10,
+     "r": [
+      "P0214"
+     ]
+    }
+   ],
+   "opt": [],
+   "hum": []
+  },
+  {
+   "id": "lic-quimica-ambiental",
+   "name": "Licenciatura en Química y Tecnología Ambiental",
+   "short": "Química y Tecnología Ambiental",
+   "plan": "2013",
+   "info": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_quimica_y_tecnologia_ambiental__plan_2013_.pdf",
+   "official": "https://www.exactas.unlp.edu.ar/uploads/docs/licenciatura_en_quimica_y_tecnologia_ambiental__plan_2013_.pdf",
+   "courses": [
+    {
+     "c": "A0201",
+     "n": "Álgebra, Cálculo Numérico y Geometría Analítica",
+     "s": 1
+    },
+    {
+     "c": "A0202",
+     "n": "Análisis Matemático I",
+     "s": 1
+    },
+    {
+     "c": "A0203",
+     "n": "Introducción a la Química",
+     "s": 1
+    },
+    {
+     "c": "A0204",
+     "n": "Física I",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202"
+     ]
+    },
+    {
+     "c": "A0205",
+     "n": "Análisis Matemático II",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202"
+     ]
+    },
+    {
+     "c": "A0206",
+     "n": "Química General",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202",
+      "A0203"
+     ]
+    },
+    {
+     "c": "A0207",
+     "n": "Física II",
+     "s": 3,
+     "r": [
+      "A0204",
+      "A0205"
+     ]
+    },
+    {
+     "c": "A0208",
+     "n": "Biología",
+     "s": 3,
+     "r": [
+      "A0203"
+     ]
+    },
+    {
+     "c": "A0209",
+     "n": "Química Inorgánica",
+     "s": 3,
+     "r": [
+      "A0206"
+     ]
+    },
+    {
+     "c": "A0210",
+     "n": "Análisis de Datos",
+     "s": 3,
+     "r": [
+      "A0205",
+      "A0206"
+     ]
+    },
+    {
+     "c": "A0211",
+     "n": "Fisicoquímica",
+     "s": 4,
+     "r": [
+      "A0207",
+      "A0209",
+      "A0210"
+     ]
+    },
+    {
+     "c": "A0212",
+     "n": "Química Orgánica I",
+     "s": 4,
+     "r": [
+      "A0209"
+     ]
+    },
+    {
+     "c": "A0213",
+     "n": "Química Analítica",
+     "s": 4,
+     "r": [
+      "A0209",
+      "A0210"
+     ]
+    },
+    {
+     "c": "U0211",
+     "n": "Inglés Científico Técnico",
+     "s": 5,
+     "r": [
+      "A0211",
+      "A0212",
+      "A0213"
+     ]
+    },
+    {
+     "c": "C0201",
+     "n": "Química Orgánica II",
+     "s": 5,
+     "r": [
+      "A0212"
+     ]
+    },
+    {
+     "c": "U0213",
+     "n": "Química Analítica Instrumental",
+     "s": 5,
+     "r": [
+      "A0213"
+     ]
+    },
+    {
+     "c": "C0202",
+     "n": "Introducción a las Ciencias Ambientales",
+     "s": 5,
+     "r": [
+      "A0208",
+      "A0211",
+      "A0213"
+     ]
+    },
+    {
+     "c": "C0204",
+     "n": "Radioactividad y Medio Ambiente",
+     "s": 5,
+     "r": [
+      "A0207",
+      "A0209"
+     ]
+    },
+    {
+     "c": "C0205",
+     "n": "Fisicoquímica Ambiental",
+     "s": 6,
+     "r": [
+      "A0211",
+      "C0202"
+     ]
+    },
+    {
+     "c": "C0206",
+     "n": "Química Biológica",
+     "s": 6,
+     "r": [
+      "A0208",
+      "A0211",
+      "A0213",
+      "C0201"
+     ]
+    },
+    {
+     "c": "C0220",
+     "n": "Fenómenos de Transporte",
+     "s": 6,
+     "r": [
+      "A0205",
+      "A0211"
+     ]
+    },
+    {
+     "c": "U0205",
+     "n": "Diseño de Experimentos",
+     "s": 7,
+     "r": [
+      "A0210",
+      "A0211"
+     ]
+    },
+    {
+     "c": "C0207",
+     "n": "Introducción a la Biofisicoquímica",
+     "s": 7,
+     "r": [
+      "A0211",
+      "C0206"
+     ]
+    },
+    {
+     "c": "C0208",
+     "n": "Introducción a la Microbiología",
+     "s": 7,
+     "r": [
+      "C0206"
+     ]
+    },
+    {
+     "c": "C0209",
+     "n": "Química Analítica Ambiental",
+     "s": 7,
+     "r": [
+      "U0213"
+     ]
+    },
+    {
+     "c": "C0221",
+     "n": "Toxicología General",
+     "s": 7,
+     "r": [
+      "A0213",
+      "C0206"
+     ]
+    },
+    {
+     "c": "C0211",
+     "n": "Ecología Microbiana",
+     "s": 8,
+     "r": [
+      "U0213",
+      "C0208"
+     ]
+    },
+    {
+     "c": "C0212",
+     "n": "Tecnologías para la Reducción de Contaminantes",
+     "s": 8,
+     "r": [
+      "C0205",
+      "C0220"
+     ]
+    },
+    {
+     "c": "C0213",
+     "n": "Ecotoxicología y Evaluación de Riesgos",
+     "s": 8,
+     "r": [
+      "C0209",
+      "C0221"
+     ]
+    },
+    {
+     "c": "C0214",
+     "n": "Tratamientos Biológicos para la Reducción de Contaminantes",
+     "s": 9,
+     "r": [
+      "C0209",
+      "C0211",
+      "C0220"
+     ]
+    },
+    {
+     "c": "C0215",
+     "n": "Tecnologías Ecocompatibles",
+     "s": 9,
+     "r": [
+      "C0212"
+     ]
+    },
+    {
+     "c": "C0216",
+     "n": "Modelos de Dispersión y Distribución de Contaminantes",
+     "s": 9,
+     "r": [
+      "C0205",
+      "C0209"
+     ]
+    },
+    {
+     "c": "OPT1",
+     "n": "Optativa",
+     "s": 9,
+     "k": "slot",
+     "pool": "opt"
+    },
+    {
+     "c": "C0218",
+     "n": "Gestión y Diagnóstico Ambiental",
+     "s": 10,
+     "r": [
+      "C0213",
+      "C0215"
+     ]
+    },
+    {
+     "c": "C0219",
+     "n": "Trabajo Final",
+     "s": 10
+    },
+    {
+     "c": "OPT2",
+     "n": "Optativa",
+     "s": 10,
+     "k": "slot",
+     "pool": "opt"
+    }
+   ],
+   "opt": [],
+   "hum": []
+  },
+  {
+   "id": "tec-quimica",
+   "name": "Tecnicatura en Química",
+   "short": "Tecnicatura en Química",
+   "plan": "2012",
+   "info": "https://www.exactas.unlp.edu.ar/uploads/docs/tecnicatura_universitaria_en_quimica__plan_2012_.pdf",
+   "official": "https://www.exactas.unlp.edu.ar/uploads/docs/tecnicatura_universitaria_en_quimica__plan_2012_.pdf",
+   "courses": [
+    {
+     "c": "A0201",
+     "n": "Álgebra, Cálculo Numérico y Geometría Analítica",
+     "s": 1
+    },
+    {
+     "c": "A0202",
+     "n": "Análisis Matemático I",
+     "s": 1
+    },
+    {
+     "c": "A0203",
+     "n": "Introducción a la Química",
+     "s": 1
+    },
+    {
+     "c": "A0204",
+     "n": "Física I",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202"
+     ]
+    },
+    {
+     "c": "A0205",
+     "n": "Análisis Matemático II",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202"
+     ]
+    },
+    {
+     "c": "A0206",
+     "n": "Química General",
+     "s": 2,
+     "r": [
+      "A0201",
+      "A0202",
+      "A0203"
+     ]
+    },
+    {
+     "c": "A0207",
+     "n": "Física II",
+     "s": 3,
+     "r": [
+      "A0204",
+      "A0205"
+     ]
+    },
+    {
+     "c": "A0208",
+     "n": "Biología",
+     "s": 3,
+     "r": [
+      "A0203"
+     ]
+    },
+    {
+     "c": "A0209",
+     "n": "Química Inorgánica",
+     "s": 3,
+     "r": [
+      "A0206"
+     ]
+    },
+    {
+     "c": "A0210",
+     "n": "Análisis de Datos",
+     "s": 3,
+     "r": [
+      "A0205",
+      "A0206"
+     ]
+    },
+    {
+     "c": "A0212",
+     "n": "Química Orgánica I",
+     "s": 4,
+     "r": [
+      "A0209"
+     ]
+    },
+    {
+     "c": "A0213",
+     "n": "Química Analítica",
+     "s": 4,
+     "r": [
+      "A0209",
+      "A0210"
+     ]
+    },
+    {
+     "c": "N0102",
+     "n": "Microbiología General",
+     "s": 4,
+     "r": [
+      "A0208"
+     ]
+    },
+    {
+     "c": "U0212",
+     "n": "Química Orgánica II",
+     "s": 5,
+     "r": [
+      "A0212"
+     ]
+    },
+    {
+     "c": "U0213",
+     "n": "Química Analítica Instrumental",
+     "s": 5,
+     "r": [
+      "A0210",
+      "A0213"
+     ]
+    },
+    {
+     "c": "N0103",
+     "n": "Introducción a la Química Biológica",
+     "s": 5,
+     "r": [
+      "A0208",
+      "A0212",
+      "A0213"
+     ]
+    }
+   ],
+   "opt": [],
+   "hum": []
   }
  ]
 }

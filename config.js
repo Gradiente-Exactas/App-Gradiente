@@ -55,7 +55,7 @@ window.GRADIENTE = {
       "color": "blue"
     },
     {
-      "title": "Reglamento de cursada",
+      "title": "Reglamento especial de cursada",
       "url": "https://www.exactas.unlp.edu.ar/reglamento-de-estudiantes/",
       "icon": "book",
       "color": "navy"
